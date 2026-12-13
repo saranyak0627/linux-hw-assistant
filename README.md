@@ -16,7 +16,3 @@ cd C:\Users\saran\linux_hw_assistant
 python cli.py --mock
 python -m unittest -v test_assistant.py
 
-## Running on Linux
-```Bash
-cd linux_hw_assistant
-python3 cli.py
